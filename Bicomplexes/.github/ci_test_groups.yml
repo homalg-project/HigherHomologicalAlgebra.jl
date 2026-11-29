@@ -1,0 +1,9 @@
+# Every group is tested in its own CI job, which tests only the listed files of docs/src.
+# `make gen` and `make gen-basic` append the .md files in docs/src which are not listed in any group
+# to the end of this file, so keep the files of the last group at the end.
+# After editing this file, run `make gen` to update .github/workflows/Test.yml.
+ci_test_groups:
+  - group: default
+    files:
+      - total-complex-freyd-categories.tst.autogen.md
+      - total-complex-of-bicomplex-morphism-using-algebroids.tst.autogen.md

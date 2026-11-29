@@ -1,0 +1,11 @@
+# Every group is tested in its own CI job, which tests only the listed files of docs/src.
+# `make gen` and `make gen-basic` append the .md files in docs/src which are not listed in any group
+# to the end of this file, so keep the files of the last group at the end.
+# After editing this file, run `make gen` to update .github/workflows/Test.yml.
+ci_test_groups:
+  - group: testing happel-theorem-in-copresheaves.tst.md
+    files:
+      - happel-theorem-in-copresheaves.tst.md
+  - group: testing latex-output-in-derived-category-of-rows.md
+    files:
+      - latex-output-in-derived-category-of-rows.md

@@ -1,0 +1,26 @@
+# Every group is tested in its own CI job, which tests only the listed files of docs/src.
+# `make gen` and `make gen-basic` append the .md files in docs/src which are not listed in any group
+# to the end of this file, so keep the files of the last group at the end.
+# After editing this file, run `make gen` to update .github/workflows/Test.yml.
+ci_test_groups:
+  - group: testing HomotopyCategoryOfFreydCategories.g.md
+    files:
+      - HomotopyCategoryOfFreydCategories.g.md
+  - group: testing HomotopyCategoryOfPreSheaves-Yoneda.g.md
+    files:
+      - HomotopyCategoryOfPreSheaves-Yoneda.g.md
+  - group: testing HomotopyCategoryOfPreSheaves.tst.md
+    files:
+      - HomotopyCategoryOfPreSheaves.tst.md
+  - group: testing StrongExceptionalCollection.g.md
+    files:
+      - StrongExceptionalCollection.g.md
+  - group: testing strong_exceptional_sequence_in_homotopy_category_of_k_rows.md
+    files:
+      - strong_exceptional_sequence_in_homotopy_category_of_k_rows.md
+  - group: testing test_convolution.tst.md
+    files:
+      - test_convolution.tst.md
+  - group: testing test_triangulated_structure.tst.md
+    files:
+      - test_triangulated_structure.tst.md

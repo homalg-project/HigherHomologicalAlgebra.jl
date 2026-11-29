@@ -4,10 +4,10 @@ authors = [
 	"Kamal Saleh <kamal.saleh@uni-siegen.de>"
 ]
 
-# Transpiled from GAP's DerivedCategories v2026.10-01
+# Transpiled from GAP's DerivedCategories v2026.11-01
 version = "0.1.0"
 
-# Current dependencies of GAP's DerivedCategories v2026.10-01
+# Current dependencies of GAP's DerivedCategories v2026.11-01
 # NeededOtherPackages:
 #   CAP >= 2026.05-02
 #   SubcategoriesForCAP >= 2026.04-01

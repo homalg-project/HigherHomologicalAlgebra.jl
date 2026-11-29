@@ -1,0 +1,11 @@
+# Every group is tested in its own CI job, which tests only the listed files of docs/src.
+# `make gen` and `make gen-basic` append the .md files in docs/src which are not listed in any group
+# to the end of this file, so keep the files of the last group at the end.
+# After editing this file, run `make gen` to update .github/workflows/Test.yml.
+ci_test_groups:
+  - group: default
+    files:
+      - test_kernel_and_cokernel_axioms_in_complexes_of_free_abelian_category.tst.autogen.md
+      - test_kernel_and_cokernel_functorials_in_complexes_of_free_abelian_category.tst.autogen.md
+      - test_random_methods_category_of_rows.tst.autogen.md
+      - test_resolutions_operations.tst.autogen.md
